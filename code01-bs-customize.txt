@@ -1,0 +1,65 @@
+(File: _VARIABLES.SCSS)
+
+// scss-docs-start color-variables
+$blue:    #0d6efd !default;
+$indigo:  #6610f2 !default;
+$purple:  #6f42c1 !default;
+$pink:    #d63384 !default;
+$red:     #dc3545 !default;
+$orange:  #fd7e14 !default;
+$yellow:  #ffc107 !default;
+$green:   #198754 !default;
+$teal:    #20c997 !default;
+$cyan:    #0dcaf0 !default;
+$gray-100: #f8f9fa !default;
+$gray-600: #6c757d !default;
+$gray-900: #212529 !default;
+// scss-docs-end color-variables
+
+// scss-docs-start theme-color-variables
+$primary:       $blue !default;
+$darkpurple:    $indigo !default;
+$purple:        $purple !default;
+$pink:          $pink !default;
+$secondary:     $gray-600 !default;
+$success:       $green !default;
+$teal:          $teal !default;
+$info:          $cyan !default;
+$warning:       $yellow !default;
+$danger:        $red !default;
+$orange:        $orange !default;
+$light:         $gray-100 !default;
+$dark:          $gray-900 !default;
+// scss-docs-end theme-color-variables
+
+// scss-docs-start product-theme-color-variables
+$primary2: #a94438;
+$minor1: #7c3f2a;
+$minor2: #d8a47f;
+// scss-docs-end product-theme-color-variables
+
+// scss-docs-start theme-colors-map
+$theme-colors: (
+  "primary":    $primary,
+  "darkpurple": $darkpurple,
+  "purple":     $purple,
+  "pink":       $pink,
+  "secondary":  $secondary,
+  "success":    $success,
+  "teal":       $teal,
+  "info":       $info,
+  "warning":    $warning,
+  "danger":     $danger,
+  "orange":     $orange,
+  "light":      $light,
+  "dark":       $dark,
+  "primary2": $primary2,
+  "minor1": $minor1,
+  "minor2": $minor2,
+  ) !default;
+  // scss-docs-end theme-colors-map
+
+(File: CUSTOM.SCSS)
+
+@import "variables";
+@import "../node_modules/bootstrap/scss/bootstrap";
